@@ -25,7 +25,13 @@ Sohbet çok mu uzadı? Mesaj hakkın mı bitti? İşe başka bir yapay zekâ mı
 
 Devam etmek için notu yeni sohbete yapıştır.
 
+## Deneme
+
+İlk metnin kısaltılmış hâli Gemini'de bir kez denendi (28 Aralık 2026). Amaç, durum, bilgiler ve sıradaki adım doğruydu. Kimsenin istemediği bir iş ve tahmini nedenler de ekledi, elimize ulaşan not da yarıda kesilmişti; bu yüzden kuralları sıkılaştırdık ve `HANDOFF END` satırını ekledik. Yeni hâli ve nottan başka bir yapay zekâda devam etme henüz denenmedi.
+
 ## Bilmen gerekenler
+
+- Not `HANDOFF END` ile bitmiyorsa kesilmiştir. Kalanını iste.
 
 - Paylaşmadan önce notu oku. Yapay zekâ bir ayrıntıyı atlayabilir veya özel bir bilgi yazabilir.
 - Yapay zekâ yalnızca hâlâ görebildiği kısmı devredebilir. Çok uzun sohbetlerde notu limit dolmadan al.

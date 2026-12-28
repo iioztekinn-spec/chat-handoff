@@ -50,9 +50,17 @@ UNSURE
 
 NEXT STEP
 Plan Day 3 around Villa Borghese, then give the full one-page list.
+
+HANDOFF END
 ```
 
+## Tested
+
+A shortened Turkish version of the first prompt was run once in Gemini (28 December 2026). The goal, status, facts and next step were right. It also listed a task nobody asked for and guessed some reasons, and the note we received was cut off, so we tightened the rules and added the `HANDOFF END` line. The new version, and continuing from a note in another AI, are not tested yet.
+
 ## Good to know
+
+- If the note does not end with `HANDOFF END`, it was cut off. Ask for the rest.
 
 - Read the note before you share it. The AI can miss a detail or include something private.
 - An AI can only hand off what it can still see. In very long chats, make a note before the limit, not after.

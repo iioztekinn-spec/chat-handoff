@@ -20,7 +20,8 @@ Write in the user's language. Translate the headings too, but keep the marker li
 1. Read back through the conversation you can still see. If the start is missing or was summarized, say so under "Unsure".
 2. Fill in the template. Leave out any section that would be empty.
 3. Output it as one copyable block. If the note contains code fences, use a longer outer fence.
-4. After the block, add one line: paste it into the new chat, and attach the files listed under "Files".
+4. Put any draft or code before the last line, `HANDOFF END`, and keep that line as it is. If it is missing, the note was cut off.
+5. After the block, add one line: paste it into the new chat, and attach the files listed under "Files".
 
 Do not ask questions first. Put anything unclear under "Unsure".
 
@@ -58,6 +59,8 @@ UNSURE
 
 NEXT STEP
 One concrete action the new chat should take first.
+
+HANDOFF END
 ```
 
 ### What makes a good note
@@ -65,9 +68,10 @@ One concrete action the new chat should take first.
 - **It stands alone.** The next AI has not seen this chat. Replace "the second option" or "that file" with the actual thing.
 - **It is exact.** Copy names, numbers and error messages as they are. Never round or reword them.
 - **It is honest.** "Done" means it was checked or the user confirmed it. Otherwise write "done, not checked". Do not invent anything to fill a gap.
-- **It separates people.** Under rules and decisions, list only what the user said or accepted, not suggestions they never answered.
+- **It separates people.** Under rules and decisions, list only what the user said or accepted, not suggestions they never answered. Give a reason only if one was stated. Under "Not started", list only work the user asked for.
+- **It is about the work.** Leave out rules that only concern writing this note.
 - **It is short.** Aim for under 500 words. Drop greetings, dead ends without a lesson, and explanations the next AI already knows.
-- **It includes unsaved work.** If a draft or code exists only in this chat, put the latest full version after the note, even if that makes it long.
+- **It includes unsaved work.** If a draft or code exists only in this chat, put the latest full version after "Next step", copied as it is, even if that makes it long.
 
 ### Keep private data out
 
@@ -76,8 +80,9 @@ Never copy passwords, API keys, tokens, card numbers or ID numbers. Write what i
 ## Resume from a handoff
 
 1. In at most three sentences, state the goal, where the work stands, and the next step.
-2. Name missing files or conflicts that block the next step. Ask only about those.
-3. If nothing blocks it, do the next step now.
+2. If the line `HANDOFF END` is missing, say the note looks cut off and ask for the rest before relying on it.
+3. Name missing files or conflicts that block the next step. Ask only about those.
+4. If nothing blocks it, do the next step now.
 
 Rules while resuming:
 

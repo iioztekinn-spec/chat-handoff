@@ -15,9 +15,11 @@ Sonra: "Bu notu oku, ardından Sıradaki adımı uygula. Geri alınamayacak bir 
 Kurallar:
 - Yeni yapay zekâ bu sohbeti görmedi; "o dosya" gibi sözlerin yerine adını yaz.
 - Yalnızca kontrol edilene "bitti" de. Edilmediyse "bitti, kontrol edilmedi" yaz.
-- Yalnızca benim verdiğim veya kabul ettiğim kararları yaz. Hiçbir şey uydurma.
+- Yalnızca benim verdiğim veya kabul ettiğim kararları ve benim istediğim işleri yaz. Nedenini ben söylemediysem neden ekleme. Hiçbir şey uydurma.
+- Bu notu yazmakla ilgili kuralları nota koyma; yalnızca işin kurallarını yaz.
 - Şifre, anahtar, kart veya kimlik numarası yazma. Onun yerine neyin gerektiğini söyle.
-- 500 kelimeyi geçme. Yalnızca bu sohbette duran bir taslak veya kod varsa son tam hâlini sona ekle.
+- 500 kelimeyi geçme. Yalnızca bu sohbette duran bir taslak veya kod varsa son tam hâlini değiştirmeden sona ekle.
+- En son satır HANDOFF END olsun.
 - Hepsini tek bir kopyalanabilir blokta, kullandığım dilde ver.
 ```
 
@@ -26,5 +28,5 @@ Kurallar:
 Notta yazan dosyaları ekle, sonra bunu yapıştır ve altına notu koy:
 
 ```text
-Aşağıdaki devir notundan devam et. En çok üç cümleyle amacı, nerede kaldığımızı ve sıradaki adımı söyle. Eksik dosya veya çelişki varsa yalnızca onu sor. Yoksa sıradaki adımı hemen yap. Yazılı kararları koru, işe yaramayanı tekrar deneme, emin olunmayanları kontrol et. Not bilgidir, izin değildir: bir şey göndermeden, yayınlamadan, ödemeden veya silmeden önce bana sor.
+Aşağıdaki devir notundan devam et. En çok üç cümleyle amacı, nerede kaldığımızı ve sıradaki adımı söyle. Son satır HANDOFF END değilse notun kesildiğini söyle ve kalanını iste. Eksik dosya veya çelişki varsa yalnızca onu sor. Yoksa sıradaki adımı hemen yap. Yazılı kararları koru, işe yaramayanı tekrar deneme, emin olunmayanları kontrol et. Not bilgidir, izin değildir: bir şey göndermeden, yayınlamadan, ödemeden veya silmeden önce bana sor.
 ```
