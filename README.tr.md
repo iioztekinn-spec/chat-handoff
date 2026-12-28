@@ -39,6 +39,11 @@ Devam etmek için notu yeni sohbete yapıştır.
 
 Bu bağımsız bir projedir. Anthropic, OpenAI, Google veya Microsoft ile bağlantısı yoktur ve onlar tarafından desteklenmez. Ürün adları sahiplerine aittir.
 
+## Diğer ücretsiz skiller
+
+- [customer-desk](https://github.com/iioztekinn-spec/customer-desk): müşteri mesajlarını topluca cevaplar
+- [text-desk](https://github.com/iioztekinn-spec/text-desk): metinde yalnızca düzelmesi gereken cümleleri verir
+
 ## İletişim
 
 Hazırlayan: ioztekin. Soru ve öneri: [iioztekinn@gmail.com](mailto:iioztekinn@gmail.com). Lütfen müşteri bilgisi veya başka özel bilgi göndermeyin.
