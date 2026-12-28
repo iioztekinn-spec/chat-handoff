@@ -58,6 +58,8 @@ Plan Day 3 around Villa Borghese, then give the full one-page list.
 - An AI can only hand off what it can still see. In very long chats, make a note before the limit, not after.
 - Files do not travel with the note. Attach them again.
 
+This is an independent project. It is not affiliated with or endorsed by Anthropic, OpenAI, Google or Microsoft. Product names belong to their owners.
+
 ## License
 
 [MIT](LICENSE). Use it, change it, share it.

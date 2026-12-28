@@ -31,6 +31,8 @@ Devam etmek için notu yeni sohbete yapıştır.
 - Yapay zekâ yalnızca hâlâ görebildiği kısmı devredebilir. Çok uzun sohbetlerde notu limit dolmadan al.
 - Dosyalar notla birlikte taşınmaz. Yeniden eklemen gerekir.
 
+Bu bağımsız bir projedir. Anthropic, OpenAI, Google veya Microsoft ile bağlantısı yoktur ve onlar tarafından desteklenmez. Ürün adları sahiplerine aittir.
+
 ## Lisans
 
 [MIT](LICENSE). Kullan, değiştir, paylaş.
