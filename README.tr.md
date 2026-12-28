@@ -1,0 +1,36 @@
+# Chat Handoff (Sohbet Devri)
+
+**İşini bir yapay zekâ sohbetinden diğerine, baştan anlatmadan taşı.**
+
+[English](README.md)
+
+Sohbet çok mu uzadı? Mesaj hakkın mı bitti? İşe başka bir yapay zekâ mı devam etsin? Chat Handoff konuşmayı tek bir kısa nota çevirir. Yeni sohbete yapıştır, kaldığın yerden devam et.
+
+- Düz metin: kod yok, hesap yok, skill'in kendisi hiçbir yere veri göndermez
+- Metin kabul eden her yapay zekâ sohbeti için: Claude, ChatGPT, Gemini, Copilot ve benzerleri
+- Her tür iş için: yazı, ders, plan, araştırma, kod
+- Yapay zekâya şifre ve anahtarları yazmamasını, kontrol edilmeyeni belirtmesini söyler
+
+## Kurmadan hemen kullan
+
+1. [prompts/tr.md](prompts/tr.md) içindeki ilk metni eski sohbetine yapıştır.
+2. Çıkan notu kopyala.
+3. Yeni sohbete notta yazan dosyaları ekle, ikinci metni notla birlikte yapıştır.
+
+## Skill olarak kur
+
+`SKILL.md` biçimini destekleyen araçlarda [`skills/chat-handoff`](skills/chat-handoff) klasörünü aracının anlattığı şekilde ekle. Sonra şunu yaz:
+
+> Bu sohbeti devret
+
+Devam etmek için notu yeni sohbete yapıştır.
+
+## Bilmen gerekenler
+
+- Paylaşmadan önce notu oku. Yapay zekâ bir ayrıntıyı atlayabilir veya özel bir bilgi yazabilir.
+- Yapay zekâ yalnızca hâlâ görebildiği kısmı devredebilir. Çok uzun sohbetlerde notu limit dolmadan al.
+- Dosyalar notla birlikte taşınmaz. Yeniden eklemen gerekir.
+
+## Lisans
+
+[MIT](LICENSE). Kullan, değiştir, paylaş.
