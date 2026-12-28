@@ -39,6 +39,10 @@ Devam etmek için notu yeni sohbete yapıştır.
 
 Bu bağımsız bir projedir. Anthropic, OpenAI, Google veya Microsoft ile bağlantısı yoktur ve onlar tarafından desteklenmez. Ürün adları sahiplerine aittir.
 
+## İletişim
+
+Hazırlayan: ioztekin. Soru ve öneri: [iioztekinn@gmail.com](mailto:iioztekinn@gmail.com). Lütfen müşteri bilgisi veya başka özel bilgi göndermeyin.
+
 ## Lisans
 
 [MIT](LICENSE). Kullan, değiştir, paylaş.

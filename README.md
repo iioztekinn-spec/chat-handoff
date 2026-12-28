@@ -68,6 +68,10 @@ A shortened Turkish version of the first prompt was run once in Gemini (28 Decem
 
 This is an independent project. It is not affiliated with or endorsed by Anthropic, OpenAI, Google or Microsoft. Product names belong to their owners.
 
+## Contact
+
+Made by ioztekin. Questions and ideas: [iioztekinn@gmail.com](mailto:iioztekinn@gmail.com). Please do not send customer data or other private details.
+
 ## License
 
 [MIT](LICENSE). Use it, change it, share it.
